@@ -4,17 +4,34 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Duvvuri Durga Prasad | Data Scientist Portfolio</title>
-  <meta name="description" content="Portfolio of Duvvuri Durga Prasad, Data Scientist skilled in ML, MLOps, AWS deployment, and Docker." />
+  <meta name="description" content="Portfolio of Duvvuri Durga Prasad, showcasing projects in machine learning, NLP, semantic search, time-series forecasting, data analytics, and MLOps." />
+  <meta name="theme-color" content="#071426" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
   <!-- Your custom styles after -->
-  <link rel="stylesheet" href="assets/styles.css">
   <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Portfolio theme overrides -->
+  <link rel="stylesheet" href="assets/styles.css">
   
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
 </head>
 <body>
+
+  <a class="skip-link" href="#main-content">Skip to portfolio content</a>
+  <section id="welcome-screen" class="welcome-screen is-hidden" aria-labelledby="welcome-title" aria-modal="true" role="dialog">
+    <div class="welcome-panel">
+      <div class="welcome-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p class="welcome-eyebrow">DATA SCIENCE · MACHINE LEARNING · AI</p>
+      <h1 id="welcome-title">Welcome to my portfolio.</h1>
+      <p class="welcome-copy">A collection of projects, practical experiments, and the work behind them — from machine learning and NLP to data analytics and model deployment.</p>
+      <button id="enter-portfolio" class="welcome-button" type="button">
+        Explore my portfolio <span aria-hidden="true">↗</span>
+      </button>
+      <p class="welcome-note">Thanks for stopping by.</p>
+    </div>
+  </section>
+
 
   <!-- Navigation -->
     <nav class="navbar navbar-expand-lg sticky-top">
@@ -76,11 +93,15 @@
   
   <header>
     <h1 style="text-align: center;">DUVVURI DURGA PRASAD</h1>
-    <p class="tagline"> Data Scientist • MLOps Practitioner • Machine Learning Engineer • Deep Learning Engineer</p>
+    <p class="tagline"> Data Science • Machine Learning • NLP • MLOps</p>
 
-    <div class="summary-card" style="background: linear-gradient(to right, #bbdffc, #ddc070); color: #000;">
+    <div class="summary-card">
         <p class="summary">
-          <strong>Aspiring Data Scientist</strong> with hands-on experience deploying scalable machine learning solutions using <strong>Python, Flask, Docker</strong>, and <strong>AWS</strong>. Recently earned a <strong>Postgraduate Diploma in Data Science & AI</strong> from the <strong>University of Liverpool</strong>, building a solid foundation in <em>machine learning, Deep learning, MLOps</em>, and <em>cloud-native deployment</em>. Skilled in modern tools like <strong>DVC, MLflow</strong>, and <strong>GitHub Actions</strong> to automate and streamline ML workflows. Passionate about writing <strong>clean, reproducible code</strong> and solving real-world problems with <strong>data-driven solutions</strong>. Eager to learn continuously, contribute fresh ideas, and thrive in dynamic, collaborative environments.
+          Data Science &amp; AI postgraduate with hands-on project experience across
+          <strong>machine learning, NLP, semantic retrieval, data analytics, and model deployment</strong>.
+          I build practical Python applications and reproducible ML workflows using tools including
+          <strong>scikit-learn, Flask, Streamlit, Docker, AWS, DVC, and MLflow</strong>.
+          I value clear problem-solving, reliable evaluation, and well-documented work.
         </p>
     </div>
 
@@ -108,29 +129,19 @@
     </script>
   </header>
 
-  <main>
-        <section id="about" class="container my-5" style="background: linear-gradient(to right, #bbdffc, #ddc070); color: #000;">
+  <main id="main-content">
+        <section id="about" class="container my-5">
           <h2 class="section-title d-flex align-items-center">
-            <i class="fas fa-user me-3" style="color: #000;"></i>
+            <i class="fas fa-user me-3"></i>
             <span class="heading-text">About Me</span>
           </h2>
           <div class="row justify-content-center">
             <div class="col-md-10">
-            <p>
-            Hello! I'm <strong>Duvvuri Durga Prasad</strong>, an aspiring Data Scientist with a strong foundation in Python, Machine Learning, and MLOps. I recently completed my <em>PG Diploma in Data Science & Artificial Intelligence</em> from the University of Liverpool and hold a Bachelor's degree in Mechanical Engineering.
-            </p>
-            <p>
-            I am passionate about transforming raw data into actionable insights that drive impactful business solutions. I have independently built and deployed end-to-end ML applications using <strong>Flask, Streamlit, Docker, and AWS</strong>, with projects spanning finance, healthcare, education, and food tech.
-            </p>
-            <p>
-            My journey from Mechanical Engineering to Data Science reflects my adaptability and drive to solve real-world problems through data-driven approaches. I value <strong>clean code, reproducibility, and data ethics</strong>, and thrive in collaborative, fast-paced environments where I can learn and contribute as a team player.
-            </p>
-            <p>
-            As a fresher, I bring a fresh perspective, a strong willingness to learn, and proven hands-on skills in modern ML and MLOps tools like DVC, MLflow, and GitHub Actions. I am eager to contribute, grow, and make a meaningful impact in a forward-thinking organization.
-            </p>
-
+              <p>I completed a <strong>Postgraduate Diploma in Data Science &amp; Artificial Intelligence</strong> at the University of Liverpool and hold a Bachelor's degree in Mechanical Engineering.</p>
+              <p>My project work covers machine learning classification, time-series forecasting, recommendation systems, semantic search, data analytics, and deployed applications. I enjoy taking a problem from data preparation and modelling through evaluation and a usable interface.</p>
+              <p>My hands-on toolkit includes <strong>Python, SQL, scikit-learn, NLP, Flask, Streamlit, Docker, AWS, DVC, and MLflow</strong>. I focus on clean, reproducible work and communicating technical decisions clearly.</p>
             </div>
-        </div>
+          </div>
         </section>
 
 
@@ -233,7 +244,7 @@
         </div>
       </div>
 
-      <h3 class="project-category"><i class="fas fa-comment-dots me-2" style="color: #000;"></i> NLP Projects</h3>
+      <h3 class="project-category"><i class="fas fa-comment-dots me-2" style="color: #000;"></i> NLP &amp; Information Retrieval</h3>
       <!-- Movie Recommender System -->
       <div class="project">
         <h3><i class="fas fa-film me-2" style="color: #000;"></i> Movie Recommender System</h3>
@@ -289,9 +300,106 @@
       </div>
 
       <!-- Predictive Modeling Projects -->
-      <h3 class="project-category"><i class="fas fa-rocket me-2" style="color: #000;"></i> MLOps & Deployment Projects</h3>
       
-      <!-- Credit Score Classification -->
+      <!-- Semantic Search Engine -->
+      <div class="project">
+        <div class="project-icon" aria-hidden="true"><i class="fas fa-magnifying-glass-chart"></i></div>
+        <h3>Semantic Search Engine</h3>
+        <div class="badge-wrapper">
+          <span class="badge task-nlp">NLP</span>
+          <span class="badge">Information Retrieval</span>
+          <span class="badge">Sentence Transformers</span>
+          <span class="badge">FAISS</span>
+        </div>
+        <p>A document retrieval application that reads text files, converts their content into dense sentence embeddings, and retrieves the most relevant matches for a natural-language query.</p>
+        <p class="project-meta"><strong>Technologies:</strong> Python · Sentence Transformers · FAISS · NumPy</p>
+        <ul class="project-highlights">
+          <li>Embeds text with <code>all-MiniLM-L6-v2</code> into normalized 384-dimensional vectors.</li>
+          <li>Uses FAISS inner-product search on normalized vectors to rank results by cosine similarity.</li>
+          <li>Saves and reloads the vector index, then supports top-k retrieval through an interactive CLI.</li>
+        </ul>
+        <div class="project-actions">
+          <a href="https://github.com/Duvvuridurgaprasad28/Semantic-Search-Engine" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary"><i class="fab fa-github me-2"></i>View GitHub</a>
+        </div>
+      </div>
+
+      <h3 class="project-category"><i class="fas fa-chart-pie me-2" style="color: #000;"></i> Data Analytics &amp; Applications</h3>
+      <div class="project">
+        <h3><i class="fas fa-utensils me-2" style="color: #000;"></i> NYC Restaurants Recommendation System</h3>
+        <div class="badge-wrapper">
+          <span class="badge task-eda">EDA</span>
+        <span class="badge predictive-modeling">Predictive Modeling</span>
+        <span class="badge task-visual">Visualization</span>
+        </div>
+          <img src="assets/images/nyc.jpg" alt="NYC Restaurants Recommendation System">
+        <p>
+          This project explores customer order data from NYC restaurants to uncover insights about cuisine popularity, customer satisfaction, and operational efficiency. By analyzing order counts, delivery times, and customer ratings, the project provides actionable recommendations to restaurant owners and food delivery platforms.
+        </p>
+        <p class="project-meta">
+          <strong><i class="fas fa-tools me-2" style="color: #e67e22;"></i>Technologies:</strong>
+          <span class="me-3"><i class="fab fa-python me-1" style="color:#3776AB;"></i>Python</span>
+          <span class="me-3"><i class="fas fa-database me-1" style="color:#0d6efd;"></i>Pandas</span>
+          <span class="me-3"><i class="fas fa-water me-1" style="color:#20c997;"></i>Seaborn</span>
+          <span class="me-3"><i class="fas fa-chart-line me-1" style="color:#ff6347;"></i>Plotly</span>
+          <span class="me-3"><i class="fas fa-chart-bar me-1" style="color:#6a1b9a;"></i>matplotlib</span>
+          <span class="me-3"><i class="fas fa-book-open me-1" style="color:#f37726;"></i>Jupyter Notebook</span>
+        </p>
+
+        <div class="project-actions">
+        <a href="https://github.com/Duvvuridurgaprasad28/NYC-Restaurants-recommendation-system" target="_blank" class="btn btn-outline-primary" 
+        aria-label="View project code on GitHub">
+          <i class="fab fa-github me-2 github-icon"></i>View GitHub</a>
+        <button class="btn btn-primary" onclick="toggleTechnicalDetails(this)">
+          <i class="fas fa-cogs me-2"></i>Technical Overview ▼
+        </button>
+        </div>
+        <div class="technical-details" style="margin-top: 10px;">
+          <p>
+            I began by cleaning and preprocessing a large dataset of restaurant orders. Using exploratory data analysis and visualization techniques (Seaborn, Plotly), I identified key trends such as the popularity of American and Japanese cuisines, and how delivery efficiency correlates with customer satisfaction.
+          </p>
+          <p>
+            Built predictive models for delivery time, order cost, and customer ratings using relevant features like cuisine type, preparation time, and day of the week.
+          </p>
+          <p>
+            The insights help stakeholders improve operational efficiency, predict delivery delays, and enhance customer experience through data-driven decisions.
+          </p>
+          <p><strong>Key highlights:</strong></p>
+          <ul style="color: black; list-style: none; padding-left: 0;">
+            <li><i class="fas fa-search me-2" style="color: #000;"></i>Comprehensive exploratory data analysis revealing customer behavior patterns.</li>
+            <li><i class="fas fa-chart-line me-2" style="color: #000;"></i>Predictive modeling for critical operational metrics.</li>
+            <li><i class="fas fa-chart-pie me-2" style="color: #000;"></i>Interactive visualizations supporting decision-making.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Student Performance Prediction -->
+      
+      <h3 class="project-category"><i class="fas fa-chart-line me-2"></i>Time Series Forecasting</h3>
+      <div class="project">
+        <div class="project-icon" aria-hidden="true"><i class="fas fa-coins"></i></div>
+        <h3>NSE 24K Gold Price Forecasting</h3>
+        <div class="badge-wrapper">
+          <span class="badge">Time Series</span>
+          <span class="badge mlops">MLOps</span>
+          <span class="badge">DVC</span>
+          <span class="badge">MLflow</span>
+          <span class="badge">CI/CD</span>
+        </div>
+        <p>An end-to-end forecasting pipeline for Indian 24K gold spot prices using NSE GOLD10G data alongside lagged global market indicators including COMEX gold, USD/INR, and the US Dollar Index.</p>
+        <p class="project-meta"><strong>Technologies:</strong> Python · pandas · yfinance · scikit-learn · LightGBM · DVC · MLflow</p>
+        <ul class="project-highlights">
+          <li>Uses time-aware feature engineering and strict lagging to reduce look-ahead leakage.</li>
+          <li>Evaluates multi-horizon forecasts with purged expanding-window walk-forward validation.</li>
+          <li>Tracks experiments and versions data and pipelines, with automated incremental data updates.</li>
+        </ul>
+        <div class="project-actions">
+          <a href="https://github.com/Duvvuridurgaprasad28/Gold_Price_Prediction_Mlflow_pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary"><i class="fab fa-github me-2"></i>View GitHub</a>
+        </div>
+      </div>
+
+<h3 class="project-category"><i class="fas fa-chart-line me-2" style="color: #000;"></i> Machine Learning Projects</h3>
+
+<!-- Credit Score Classification -->
       <div class="project">
         <h3><i class="fas fa-university me-2" style="color: #000;"></i> Credit Score Classification</h3>
         <div class="badge-wrapper">
@@ -344,57 +452,8 @@
       </div>
 
       <!-- NYC Restaurants Recommendation System -->
-      <h3 class="project-category"><i class="fas fa-chart-pie me-2" style="color: #000;"></i> Data Analysis & Insights Projects</h3>
-      <div class="project">
-        <h3><i class="fas fa-utensils me-2" style="color: #000;"></i> NYC Restaurants Recommendation System</h3>
-        <div class="badge-wrapper">
-          <span class="badge task-eda">EDA</span>
-        <span class="badge predictive-modeling">Predictive Modeling</span>
-        <span class="badge task-visual">Visualization</span>
-        </div>
-          <img src="assets/images/nyc.jpg" alt="NYC Restaurants Recommendation System">
-        <p>
-          This project explores customer order data from NYC restaurants to uncover insights about cuisine popularity, customer satisfaction, and operational efficiency. By analyzing order counts, delivery times, and customer ratings, the project provides actionable recommendations to restaurant owners and food delivery platforms.
-        </p>
-        <p class="project-meta">
-          <strong><i class="fas fa-tools me-2" style="color: #e67e22;"></i>Technologies:</strong>
-          <span class="me-3"><i class="fab fa-python me-1" style="color:#3776AB;"></i>Python</span>
-          <span class="me-3"><i class="fas fa-database me-1" style="color:#0d6efd;"></i>Pandas</span>
-          <span class="me-3"><i class="fas fa-water me-1" style="color:#20c997;"></i>Seaborn</span>
-          <span class="me-3"><i class="fas fa-chart-line me-1" style="color:#ff6347;"></i>Plotly</span>
-          <span class="me-3"><i class="fas fa-chart-bar me-1" style="color:#6a1b9a;"></i>matplotlib</span>
-          <span class="me-3"><i class="fas fa-book-open me-1" style="color:#f37726;"></i>Jupyter Notebook</span>
-        </p>
 
-        <div class="project-actions">
-        <a href="https://github.com/Duvvuridurgaprasad28/NYC-Restaurants-recommendation-system" target="_blank" class="btn btn-outline-primary" 
-        aria-label="View project code on GitHub">
-          <i class="fab fa-github me-2 github-icon"></i>View GitHub</a>
-        <button class="btn btn-primary" onclick="toggleTechnicalDetails(this)">
-          <i class="fas fa-cogs me-2"></i>Technical Overview ▼
-        </button>
-        </div>
-        <div class="technical-details" style="margin-top: 10px;">
-          <p>
-            I began by cleaning and preprocessing a large dataset of restaurant orders. Using exploratory data analysis and visualization techniques (Seaborn, Plotly), I identified key trends such as the popularity of American and Japanese cuisines, and how delivery efficiency correlates with customer satisfaction.
-          </p>
-          <p>
-            Built predictive models for delivery time, order cost, and customer ratings using relevant features like cuisine type, preparation time, and day of the week.
-          </p>
-          <p>
-            The insights help stakeholders improve operational efficiency, predict delivery delays, and enhance customer experience through data-driven decisions.
-          </p>
-          <p><strong>Key highlights:</strong></p>
-          <ul style="color: black; list-style: none; padding-left: 0;">
-            <li><i class="fas fa-search me-2" style="color: #000;"></i>Comprehensive exploratory data analysis revealing customer behavior patterns.</li>
-            <li><i class="fas fa-chart-line me-2" style="color: #000;"></i>Predictive modeling for critical operational metrics.</li>
-            <li><i class="fas fa-chart-pie me-2" style="color: #000;"></i>Interactive visualizations supporting decision-making.</li>
-          </ul>
-        </div>
-      </div>
 
-      <!-- Student Performance Prediction -->
-      <h3 class="project-category"><i class="fas fa-chart-line me-2" style="color: #000;"></i> Predictive Modeling Projects</h3>
       <div class="project">
         <h3><i class="fas fa-user-graduate me-2" style="color: #000;"></i> Student Performance Prediction</h3>
         <div class="badge-wrapper">
@@ -710,7 +769,7 @@
                 Movie Recommender System
                 <span class="badge bg-danger ms-1">Entertainment AI</span>
                 <span class="badge bg-success ms-2">Streamlit App</span>
-                <span class="badge bg-dark ms-1">MLOps</span>
+                
                 <span class="badge bg-info ms-1">NLP</span>
               </h5>
 
@@ -916,7 +975,32 @@
           </div>
         </div>
       </div>
-    </div>
+    
+      <div class="col-md-6 col-lg-4 featured-semantic-search">
+        <div class="card shadow-sm h-100 featured-project">
+          <div class="card-body d-flex flex-column">
+            <div class="flex-grow-1">
+              <h5 class="card-title"><i class="fas fa-magnifying-glass-chart me-2"></i>Semantic Search Engine</h5>
+              <p class="card-description">Meaning-based document retrieval using sentence embeddings, FAISS indexing, and cosine similarity.</p>
+              <div class="badge-wrapper"><span class="badge task-nlp">NLP</span><span class="badge">FAISS</span></div>
+            </div>
+            <a href="https://github.com/Duvvuridurgaprasad28/Semantic-Search-Engine" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary mt-3">View GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 featured-gold-forecast">
+        <div class="card shadow-sm h-100 featured-project">
+          <div class="card-body d-flex flex-column">
+            <div class="flex-grow-1">
+              <h5 class="card-title"><i class="fas fa-chart-line me-2"></i>NSE 24K Gold Price Forecasting</h5>
+              <p class="card-description">Leakage-aware, multi-horizon time-series forecasting with walk-forward evaluation and MLOps tracking.</p>
+              <div class="badge-wrapper"><span class="badge">Time Series</span><span class="badge mlops">MLOps</span></div>
+            </div>
+            <a href="https://github.com/Duvvuridurgaprasad28/Gold_Price_Prediction_Mlflow_pipeline" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary mt-3">View GitHub</a>
+          </div>
+        </div>
+      </div>
+</div>
   </section>
 
       <!-- JavaScript to toggle visibility -->
@@ -1116,5 +1200,6 @@
   <!-- Bootstrap JavaScript Bundle with Popper -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
+  <script src="assets/portfolio.js" defer></script>
 </body>
 </html>
